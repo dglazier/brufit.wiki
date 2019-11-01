@@ -1,0 +1,1 @@
+[[How can I split my data into seperate datasets in mutiple variables and perform the same fit on each dataset ?|DataSplit]]
