@@ -1,1 +1,2 @@
-[How To|HowTo]
+[[How To]|[HowTo]]
+
