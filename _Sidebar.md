@@ -1,3 +1,3 @@
 [[HowTo]]
 
-  + [[DataSplits]]
+  + [[DataSplit]]
